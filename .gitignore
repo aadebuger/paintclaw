@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual env
+.venv/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Generated images
+out_*/
+collages/
+comparison/
+smoke_out.png
+paintclaw_out.png
+*.png
+!assets/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
